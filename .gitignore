@@ -1,0 +1,99 @@
+
+# Machine Learning Development
+
+# Virtual environments
+/.venv/
+/venv/
+/env/
+
+# Python
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.coverage
+.coverage.*
+htmlcov/
+.mypy_cache/
+.ruff_cache/
+*.egg-info/
+
+# Environment variables
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+credentials.json
+secrets.json
+
+# Medical datasets
+/data/raw/
+/data/interim/
+/data/processed/
+/data/external/
+/data/private/
+
+# Clinical data
+*.psv
+*.dcm
+*.dicom
+*.nii
+*.nii.gz
+
+# Dataset archives
+*.tar.gz
+*.tgz
+*.7z
+*.rar
+
+# Trained model weights
+*.pt
+*.pth
+*.ckpt
+*.onnx
+*.safetensors
+*.h5
+*.hdf5
+*.pkl
+*.joblib
+
+# Generated ML outputs
+/artifacts/
+/checkpoints/
+/outputs/
+/runs/
+/logs/
+/wandb/
+/mlruns/
+
+# Training logs
+*.log
+events.out.tfevents.*
+
+# Databases
+*.db
+*.sqlite
+*.sqlite3
+*.duckdb
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Frontend dependencies
+node_modules/
+.vite/
+/frontend/dist/
+
+# Development environment
+.vscode/
+.idea/
+
+# Operating system
+desktop.ini
+Thumbs.db
+.DS_Store
+
+# Temporary files
+*.tmp
+*.temp
+*.bak
